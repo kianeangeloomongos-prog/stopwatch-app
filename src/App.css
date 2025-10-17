@@ -1,38 +1,54 @@
+body {
+  background-color: #0f172a;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
 .App {
   text-align: center;
+  margin-top: 100px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.display {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  font-weight: 600;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.buttons button {
+  margin: 8px;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #2563eb;
   color: white;
+  transition: background 0.2s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.buttons button:hover {
+  background-color: #1e40af;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.buttons button:nth-child(2) {
+  background-color: #f87171;
+}
+
+.buttons button:nth-child(2):hover {
+  background-color: #b91c1c;
+}
+
+.buttons button:nth-child(3) {
+  background-color: #facc15;
+  color: black;
+}
+
+.buttons button:nth-child(3):hover {
+  background-color: #ca8a04;
 }
